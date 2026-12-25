@@ -1,7 +1,7 @@
 <a href="https://usmanghanics.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img alt="Usman Ghani, Software and Application Engineer at Veloq. I build and ship apps. 5K+ SnapCut downloads, 1st at CodeX 3.0, #1 on CTF Square." src="assets/banner-light.png" width="100%">
+    <img alt="Usman Ghani, Software and Application Engineer at Veloq. I build and ship apps. 5K+ SnapCut downloads, 1st at CodeX 4.0, #1 on CTF Square." src="assets/banner-light.png" width="100%">
   </picture>
 </a>
 
@@ -47,7 +47,7 @@ My apps are live on Google Play and the App Store with thousands of downloads, a
 
 ### Awards and rankings
 
-<a href="https://usmanghanics.vercel.app/#achievements"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.png"><img src="assets/awards-light.png" width="100%" alt="1st at CodeX 3.0. #1 on CTF Square, National CERT Pakistan. 2nd Runner-Up at AUREX 2026, Bahria University. 3rd at Visio Spark, COMSATS University Vehari."></picture></a>
+<a href="https://usmanghanics.vercel.app/#achievements"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/awards-dark.png"><img src="assets/awards-light.png" width="100%" alt="#1 on CTF Square, National CERT Pakistan, 27,980 points. 1st at CodeX 4.0, Namal University. 1st in Competitive Coding at the AWS Hackathon, University of Mianwali. 1st at CodeX 3.0. 17th of 801 teams at CSS CTF 2026. Top 6% at the battleCTF Qualifier. 2nd Runner-Up at AUREX 2026, Bahria University. 3rd at Visio Spark, COMSATS University Vehari."></picture></a>
 
 ### Tools I ship with
 
